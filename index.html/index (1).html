@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+<title>COFFEE HOUSE</title>
+</head>
+
+<body>
+<header>
+    <h1>COFFEE</h1>
+    <nav>
+        <a href="#menu">Меню</a> 
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>      
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Кофе как искусство</h2>
+    <p class="hero-sub">
+        Мы обжариваем зерно, подбираем идеальные пропорции  
+        и готовим кофе, который хочется запомнить.
+    </p>
+        <p class="about-text">
+        Без спешки. Без компромиссов. Только вкус и атмосфера.
+    </p>
+</section>
+
+<section id="menu" class="section">
+    <h2>Меню</h2>
+
+
+ <div class="hero-actions">
+        <a href="#menu" class="btn">Выбрать кофе</a>
+        <a href="#about" class="btn ghost">Наша история</a>
+    </div>
+     <!-- Авторские напитки-->
+     <h3 id="custom-drinks" style="margin:30px 0 15px; opacity:0.6;">Авторские напитки</h3>
+     <div class="menu">
+
+        <div class="card drink-card" data-category="coffee"
+             data-m="395" >
+            <h3>Карамельный дым</h3>
+             <p>Эспрессо + карамельный сироп + щепотка копчёной соли + вспененное молоко</p>
+             <p>Вкус: сладкий, сливочный, с неожиданной глубиной</p>
+
+<p class="price">Цена: <span class="total-price">395</span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+<span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+    </span>
+    M 300 мл
+</span>
+        </div>
+        
+        </div>
+
+        
+        <div class="card drink-card" data-category="coffee"
+             data-m="435" >
+            <h3>Медовый пряник</h3>
+            <p>Эспрессо + мёд + имбирь + корица + молоко</p>
+            <br>
+            <p>Вкус: как свежая рождественская выпечка в чашке</p>
+
+<p class="price">Цена: <span class="total-price">435 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+<span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+    </span>
+    M 300 мл
+</span>
+        </div>
+        
+        </div>
+
+        <div class="card drink-card" data-category="coffee"
+        data-m="435" >
+        <h3>Огненный мокко</h3>
+        <p>Эспрессо + тёмный шоколад + щепотка чили + корица</p>
+        <p>Вкус: сначала шоколад, потом тёплое острое послевкусие</p>
+
+<p class="price">Цена: <span class="total-price">435 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+<span class="size" data-size="m">
+<span class="cup medium">
+   <span class="steam">
+       <span></span>
+       <span></span>
+       <span></span>
+   </span>
+
+   <span class="liquid"></span>
+</span>
+M 300 мл
+</span>
+       </div>
+       
+        </div>
+        </div>
+
+    <!-- горячий кофе  -->
+    <h3 id="hot-coffee" style="margin:40px 0 20px; opacity:0.7;">Горячий Кофе</h3>
+    <div class="menu">
+        <div class="card" data-category="coffee">
+            <h3>Эспрессо</h3>
+            <p>30 мл</p>
+            <h3>Дупио</h3>
+            <p>60 мл</p>
+        </div>
+
+        <div class="card drink-card" data-category="coffee"
+        data-s="265" data-m="275" >
+       <h3>Фильр-кофе</h3>
+   
+       <p class="price">Цена: <span class="total-price">265 </span></p>
+   
+       <!-- РАЗМЕР -->
+       <div class="sizes">
+
+        <span class="size active" data-size="s">
+            <span class="cup small">
+                <span class="steam">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+                <span class="liquid"></span>
+            </span>
+            S 200 мл
+        </span>
+    
+        <span class="size" data-size="m">
+            <span class="cup medium">
+                <span class="steam">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            
+                <span class="liquid"></span>
+            </span>
+            M 300 мл
+        </span>
+    
+    </div>
+       <!-- НАСТРОЙКИ -->
+       <div class="options hidden">
+   
+           <!-- МОЛОКО -->
+           <p class="milk-title">Молоко:</p>
+           <div class="milk-options">
+               <span class="milk-option active" data-price="0">Без</span>
+               <span class="milk-option" data-price="40">Обычное +40</span>
+               <span class="milk-option" data-price="40">Сливки +40</span>
+               <span class="milk-option" data-price="50">Безлактозное +50</span>
+               <span class="milk-option" data-price="60">Овсяное +60</span>
+               <span class="milk-option" data-price="60">Миндальное +60</span>
+               <span class="milk-option" data-price="60">Кокосовое +60</span>
+           </div>
+   
+           <!-- СИРОП -->
+           <p class="milk-title">Сироп:</p>
+           <div class="syrup-options">
+               <span class="syrup-option active" data-price="0">Без сиропа</span>
+               <span class="syrup-option" data-price="40">Ваниль +40</span>
+               <span class="syrup-option" data-price="40">Карамель +40</span>
+               <span class="syrup-option" data-price="40">Фисташковый +40</span>
+               <span class="syrup-option" data-price="40">Лесной орех +40</span>
+               <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+               <span class="syrup-option" data-price="40">Фундук +40</span>
+               <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+               <span class="syrup-option" data-price="40">Лаванда +40</span>
+               
+        </div></div>
+        
+        </div>
+
+        <div class="card drink-card" data-category="coffee"
+        data-s="330" data-m="355" data-l="375">
+       <h3>Американо</h3>
+   
+       <p class="price">Цена: <span class="total-price">330 </span></p>
+   
+       <!-- РАЗМЕР -->
+       <div class="sizes">
+
+        <span class="size active" data-size="s">
+            <span class="cup small">
+                <span class="steam">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+                <span class="liquid"></span>
+            </span>
+            S 200 мл
+        </span>
+    
+        <span class="size" data-size="m">
+            <span class="cup medium">
+                <span class="steam">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            
+                <span class="liquid"></span>
+            </span>
+            M 300 мл
+        </span>
+    
+        <span class="size" data-size="l">
+            <span class="cup large">
+                <span class="steam">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+                <span class="liquid"></span>
+            </span>
+            L 400 мл
+        </span>
+    </div>
+       <!-- НАСТРОЙКИ -->
+       <div class="options hidden">
+   
+           <!-- Добавки -->
+           <p class="milk-title">Добавки:</p>
+           <div class="milk-options">
+               <span class="milk-option active" data-price="0">Без</span>
+               <span class="milk-option" data-price="40">Обычное +40</span>
+               <span class="milk-option" data-price="40">Сливки +40</span>
+               <span class="milk-option" data-price="50">Безлактозное +50</span>
+               <span class="milk-option" data-price="60">Овсяное +60</span>
+               <span class="milk-option" data-price="60">Миндальное +60</span>
+               <span class="milk-option" data-price="60">Кокосовое +60</span>
+           </div>
+   
+           <!-- СИРОП -->
+           <p class="milk-title">Сироп:</p>
+           <div class="syrup-options">
+               <span class="syrup-option active" data-price="0">Без сиропа</span>
+               <span class="syrup-option" data-price="40">Ваниль +40</span>
+               <span class="syrup-option" data-price="40">Карамель +40</span>
+               <span class="syrup-option" data-price="40">Фисташковый +40</span>
+               <span class="syrup-option" data-price="40">Лесной орех +40</span>
+               <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+               <span class="syrup-option" data-price="40">Фундук +40</span>
+               <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+               <span class="syrup-option" data-price="40">Лаванда +40</span>
+               
+         </div></div>
+        
+         </div>
+
+
+<div class="card drink-card" data-category="coffee"
+data-s="375" data-m="395" data-l="425">
+<h3>Капучино</h3>
+
+<p class="price">Цена: <span class="total-price">375 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+<span class="size active" data-size="s">
+    <span class="cup small">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+    </span>
+    S 200 мл
+</span>
+
+<span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+    </span>
+    M 300 мл
+</span>
+
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- МОЛОКО -->
+   <p class="milk-title">Молоко:</p>
+   <div class="milk-options">
+       <span class="milk-option active" data-price="0">Обычное</span>
+       <span class="milk-option" data-price="50">Безлактозное +50</span>
+       <span class="milk-option" data-price="60">Овсяное +60</span>
+       <span class="milk-option" data-price="60">Миндальное +60</span>
+       <span class="milk-option" data-price="60">Кокосовое +60</span>
+   </div>
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+       
+     </div> </div>
+    
+    </div>
+
+    <div class="card drink-card" data-category="coffee"
+ data-m="385" data-l="405">
+<h3>Латте</h3>
+
+<p class="price">Цена: <span class="total-price">385</span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+<span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+    </span>
+    M 300 мл
+</span>
+
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- МОЛОКО -->
+   <p class="milk-title">Молоко:</p>
+   <div class="milk-options">
+       <span class="milk-option active" data-price="0">Обычное</span>
+       <span class="milk-option" data-price="50">Безлактозное +50</span>
+       <span class="milk-option" data-price="60">Овсяное +60</span>
+       <span class="milk-option" data-price="60">Миндальное +60</span>
+       <span class="milk-option" data-price="60">Кокосовое +60</span>
+   </div>
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+       
+     </div> </div>
+     
+    </div>
+
+    <div class="card drink-card" data-category="coffee"
+ data-m="405" data-l="425">
+<h3>Мокка</h3>
+
+<p class="price">Цена: <span class="total-price">405</span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+<span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+    </span>
+    M 300 мл
+</span>
+
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- МОЛОКО -->
+   <p class="milk-title">Молоко:</p>
+   <div class="milk-options">
+       <span class="milk-option active" data-price="0">Обычное</span>
+       <span class="milk-option" data-price="50">Безлактозное +50</span>
+       <span class="milk-option" data-price="60">Овсяное +60</span>
+       <span class="milk-option" data-price="60">Миндальное +60</span>
+       <span class="milk-option" data-price="60">Кокосовое +60</span>
+   </div>
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+       
+     </div></div>
+     
+    </div>
+
+    <div class="card drink-card" data-category="coffee"
+ data-m="430" data-l="450">
+<h3>Раф</h3>
+
+<p class="price">Цена: <span class="total-price">430</span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+
+<span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+    </span>
+    M 300 мл
+</span>
+
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+       
+     </div> </div>
+      
+    </div>
+
+    <div class="card drink-card" data-category="coffee"
+data-s="375">
+<h3>Флет вайт</h3>
+
+<p class="price">Цена: <span class="total-price">375 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+
+<span class="size active" data-size="s">
+    <span class="cup small">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+    </span>
+    S 200 мл
+</span>
+
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+       
+     </div> </div>
+     
+    </div> </div>
+
+     <h3 id="cold-coffee" style="margin:40px 0 20px; opacity:0.7;">Холодный кофе</h3>
+    <div class="menu"> 
+
+        <div class="card drink-card cold" data-category="coffee"
+         data-l="375">
+<h3>Айс Американо</h3>
+
+<p class="price">Цена: <span class="total-price">375 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+        <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+       </div></div>
+       
+       </div>
+
+        <div class="card drink-card cold" data-category="coffee"
+        data-l="375">
+<h3>Айс Латте</h3>
+
+<p class="price">Цена: <span class="total-price">375 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+             <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- МОЛОКО -->
+   <p class="milk-title">Молоко:</p>
+   <div class="milk-options">
+       <span class="milk-option active" data-price="0">Обычное</span>
+       <span class="milk-option" data-price="50">Безлактозное +50</span>
+       <span class="milk-option" data-price="60">Овсяное +60</span>
+       <span class="milk-option" data-price="60">Миндальное +60</span>
+       <span class="milk-option" data-price="60">Кокосовое +60</span>
+   </div>
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+    </div></div>
+    
+    </div>
+
+ <div class="card drink-card cold" data-category="coffee"
+        data-l="375">
+<h3>Айс Раф</h3>
+
+<p class="price">Цена: <span class="total-price">375 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+             <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+    </div></div>
+    
+    </div>
+
+         <div class="card drink-card cold" data-category="coffee"
+         data-l="425">
+<h3>Фраппе</h3>
+<p>Мокка/Карамель</p>
+
+<p class="price">Цена: <span class="total-price">425 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+<span class="size" data-size="l">
+    <span class="cup large">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span class="liquid"></span>
+             <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    L 400 мл
+</span>
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+    </div></div>
+    
+    </div>
+
+               <div class="card drink-card cold" data-category="coffee"
+ data-m="430">
+<h3>Сливочный колд-брю </h3>
+
+<p class="price">Цена: <span class="total-price">430 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+    <span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+             <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    M 300 мл
+</span>
+
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+    </div></div>
+    
+    </div>
+
+         <div class="card drink-card cold" data-category="coffee"
+         data-m="430">
+<h3>Кофе-тоник </h3>
+
+<p class="price">Цена: <span class="total-price">430 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+    <span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+             <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    M 300 мл
+</span>
+
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+    </div></div>
+    
+    </div>
+
+        <div class="card drink-card cold" data-category="coffee"
+         data-m="430">
+<h3>Бамбл</h3>
+
+<p class="price">Цена: <span class="total-price">430 </span></p>
+
+<!-- РАЗМЕР -->
+<div class="sizes">
+    <span class="size" data-size="m">
+    <span class="cup medium">
+        <span class="steam">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    
+        <span class="liquid"></span>
+             <span class="bubbles">
+    <span></span>
+    <span></span>
+    <span></span>
+</span>
+    </span>
+    M 300 мл
+</span>
+
+</div>
+<!-- НАСТРОЙКИ -->
+<div class="options hidden">
+
+   <!-- СИРОП -->
+   <p class="milk-title">Сироп:</p>
+   <div class="syrup-options">
+       <span class="syrup-option active" data-price="0">Без сиропа</span>
+       <span class="syrup-option" data-price="40">Ваниль +40</span>
+       <span class="syrup-option" data-price="40">Карамель +40</span>
+       <span class="syrup-option" data-price="40">Фисташковый +40</span>
+       <span class="syrup-option" data-price="40">Лесной орех +40</span>
+       <span class="syrup-option" data-price="40">Соленая карамель +40</span>
+       <span class="syrup-option" data-price="40">Фундук +40</span>
+       <span class="syrup-option" data-price="40">Лесные ягода +40</span>
+       <span class="syrup-option" data-price="40">Лаванда +40</span>
+
+    </div></div>
+    
+    </div></div>
+
+</section>
+
+<div class="parallax"></div>
+
+<section id="about" class="section">
+
+    <h2>О нас</h2>
+
+    <p class="about-subtitle">
+    История вкуса, который стал привычкой.
+    </p>
+    
+    <p class="about-text reveal">
+        Мы создаем атмосферу, где кофе — это эстетика и стиль.
+    </p>
+
+    <p class="about-text reveal">
+        Всё началось с идеи найти кофе, который хочется пить каждый день.
+    </p>
+
+    <p class="about-text reveal">
+        Мы пробовали десятки зёрен, пока не нашли идеальный баланс вкуса.
+    </p>
+
+    <p class="about-text reveal">
+        Так появилась наша кофейня — место, где можно замедлиться.
+    </p>
+
+    <p class="about-text reveal">
+        Сегодня мы просто продолжаем делать хороший кофе и делиться им.
+    </p>
+
+</section>
+
+<section id="contact" class="section">
+    <h2>Контакты</h2>
+
+    <p>📍 Москва, Топчик, 67</p>
+    <p>🕒 08:00 — 22:00</p>
+    <p>📞 +7 (999) 123-45-67</p>
+</section>
+<button id="openModal" class="fixed-btn">Работать у нас</button>
+<footer>
+    © 2026 COFFEE HOUSE
+</footer>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+
+        <h2>Заявка на работу</h2>
+
+        <form id="jobForm">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Телефон" required>
+            <input type="email" placeholder="Email" required>
+
+            <select required>
+                <option value="">Выберите должность</option>
+                <option>Бариста</option>
+                <option>Кассир</option>
+                <option>Администратор</option>
+            </select>
+
+            <textarea placeholder="Коротко о себе"></textarea>
+
+            <button type="submit">Отправить</button>
+        </form>
+
+        <p id="status"></p>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
